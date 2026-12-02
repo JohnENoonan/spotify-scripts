@@ -20,7 +20,7 @@ These scripts were designed primarily for archiving personal liked songs and for
 	```
 
 ## Running 
-Each script uses Argparser, simply run the python scripts from the CLI with the appropriate arguments. The `--help` argument will ist all possible arguments. 
+Each script uses Argparser, simply run the python scripts from the CLI with the appropriate arguments. The `--help` argument will list all possible arguments. 
 
 ## License
 This work is licensed under a
